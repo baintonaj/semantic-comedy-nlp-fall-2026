@@ -3,4 +3,4 @@ final rule,82.0,25.7,0.22
 decision tree,82.0,25.7,0.22
 Naive Bayes,74.1,11.4,0.35
 attention + FastText,86.3,13.6,0.16
-HateBERT,87.1,11.8,0.15
+HateBERT,89.9,16.4,0.11

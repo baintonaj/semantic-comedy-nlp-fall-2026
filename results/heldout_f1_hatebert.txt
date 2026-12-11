@@ -1,1 +1,1 @@
-F1 on the held-out 10% of train: HateBERT 0.812
+F1 on the held-out 10% of train: HateBERT 0.814

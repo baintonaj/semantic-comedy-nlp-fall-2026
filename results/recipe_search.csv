@@ -12,7 +12,7 @@ attention + FastText,original,0.732,True
 attention + FastText,+ dev,0.736,True
 attention + FastText,+ rating,0.756,True
 attention + FastText,+ markers,0.775,True
-HateBERT,original,0.812,True
-HateBERT,+ dev,0.818,True
-HateBERT,+ rating,0.831,True
-HateBERT,+ markers,0.814,False
+HateBERT,original,0.814,True
+HateBERT,+ dev,0.811,False
+HateBERT,+ rating,0.818,True
+HateBERT,+ markers,0.813,False
