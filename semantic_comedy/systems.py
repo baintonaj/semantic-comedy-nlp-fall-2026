@@ -1,4 +1,4 @@
-"""The baseline, the word-count rules from Update 2, and the two scikit-learn models."""
+"""The baseline, the word-count rules, and the two scikit-learn models."""
 from abc import ABC, abstractmethod
 
 import numpy as np
@@ -82,7 +82,7 @@ class GroupWordRule(OffenseClassifier):
 
 
 class FinalRule(GroupWordRule):
-    """The Update 2 rule: offensive if the joke has a curse word or enough group words."""
+    """The final word-count rule: offensive if the joke has a curse word or enough group words."""
 
     name = "final rule"
 

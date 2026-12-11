@@ -26,6 +26,7 @@ semantic-comedy-nlp-fall-2026/
 │   ├── selection.py              # choosing each model's recipe on held-out train
 │   ├── cross_validation.py       # CrossValidation: original vs. improved over all rated jokes
 │   ├── scoring.py                # precision, recall, F1, 95% range
+│   ├── progress.py               # the shared progress display (rich)
 │   └── report.py                 # Report: every table and chart in results/
 ├── data/
 │   ├── hahackathon/              # hahackathon_{train,test,gold_all_10k}.csv
@@ -34,9 +35,11 @@ semantic-comedy-nlp-fall-2026/
 │   ├── prof/                     # PrOf code: profanity_obfuscation.py (MIT license)
 │   └── shortjokes.csv            # Kaggle Short Jokes (231k jokes)
 ├── resources/
-│   ├── hyperparameter_search.md  # every setting the model search tried, and its train F1
 │   ├── prof_table.tsv            # PrOf word table (where PrOf's code expects it)
 │   └── target_keywords.csv       # HaHackathon Table 1 group words
+├── LICENSE
+├── Makefile                      # make all / setup / download / run / retrain
+├── requirements.txt              # exact package versions
 ├── results/                      # tables (.csv), figures (.png), summary.md
 └── cache/                        # made on the first run: trained HateBERT models, cross-validation flags (not in git; delete to redo)
 ```
@@ -51,13 +54,17 @@ All the data is copied into `data/` so the code runs straight from a clone. Orig
 
 ## Run
 
+Needs Python 3.13. `requirements.txt` pins the exact package versions used to make `results/`.
+
 ```bash
 make setup      # make .venv and install the packages
 make download   # HateBERT, once
 make run        # python main.py
 ```
 
-`make` alone lists every command, including `make notes` (copy results into `../result_notes/`) and `make retrain`.
+Or `make all` to do all three in order.
+
+`make` alone lists every command, including `make retrain`.
 
 The first run takes about 1 hour on an Apple GPU: it fine-tunes HateBERT about 14 times (recipe choice and cross-validation). It saves those in `cache/`, so later runs take a few minutes. CPU work runs in parallel on every core (joblib; works on macOS, Windows and Linux); it was checked to give exactly the same results as running one job at a time. GPU training is not exactly repeatable, so delete `cache/` only if you want to retrain.
 

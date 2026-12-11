@@ -22,7 +22,8 @@ CACHE = Path("cache")   # trained HateBERT models and cross-validation flags, so
 # The GPU, if there is one: NVIDIA (Windows, Linux) or Apple; otherwise the CPU.
 DEVICE = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
 
-# Settings chosen on train only (see resources/hyperparameter_search.md)
+# Settings chosen on train only, never on test: the tree and Naive Bayes by a GridSearchCV over depth / min_df,
+# alpha (5-fold F1); attention and HateBERT by the best F1 on the held-out 10% of train.
 TREE_DEPTH = 2
 NAIVE_BAYES_MIN_DF, NAIVE_BAYES_ALPHA = 2, 0.5
 ATTENTION_HIDDEN, ATTENTION_LEARNING_RATE, ATTENTION_EPOCHS = 32, 0.001, 15

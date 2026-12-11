@@ -10,8 +10,9 @@ from pathlib import Path
 from transformers import AutoModelForMaskedLM, AutoTokenizer
 
 NAME = "GroNLP/hateBERT"
+REVISION = "ab7a2d40f6c973cb57e63f23bfa2b51d981d028c"   # the exact version used for results/
 OUT = Path("data/hatebert/model")
 
-AutoTokenizer.from_pretrained(NAME).save_pretrained(OUT)
-AutoModelForMaskedLM.from_pretrained(NAME).save_pretrained(OUT)
+AutoTokenizer.from_pretrained(NAME, revision=REVISION).save_pretrained(OUT)
+AutoModelForMaskedLM.from_pretrained(NAME, revision=REVISION).save_pretrained(OUT)
 print("saved", NAME, "to", OUT)

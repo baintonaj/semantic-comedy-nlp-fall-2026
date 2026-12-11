@@ -49,7 +49,7 @@ def main() -> None:
         report.data_charts()
     print(f"  7 counts per joke, and a copy of each rated joke with markers before our words. Charts in {RESULTS}/.")
 
-    step(3, "The word-count rules from Update 2",
+    step(3, "The word-count rules",
          "Nothing is learned: a rule flags a joke with a curse word and/or enough group words.")
     with console.status("choosing the rule thresholds"):
         group_rule = GroupWordRule().fit(data.train)
