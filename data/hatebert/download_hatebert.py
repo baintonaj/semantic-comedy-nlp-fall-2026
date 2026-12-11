@@ -1,0 +1,17 @@
+"""Download HateBERT (Caselli et al. 2021) once, so the code can load it without the internet.
+
+Usage (from the repo folder):
+    python data/hatebert/download_hatebert.py
+Saves the tokenizer and model weights to data/hatebert/model/ (about 440 MB).
+HateBERT is BERT-base, retrained on Reddit comments from communities banned for being offensive or hateful.
+"""
+from pathlib import Path
+
+from transformers import AutoModelForMaskedLM, AutoTokenizer
+
+NAME = "GroNLP/hateBERT"
+OUT = Path("data/hatebert/model")
+
+AutoTokenizer.from_pretrained(NAME).save_pretrained(OUT)
+AutoModelForMaskedLM.from_pretrained(NAME).save_pretrained(OUT)
+print("saved", NAME, "to", OUT)

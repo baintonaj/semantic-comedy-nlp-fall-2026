@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.5
+scipy>=1.15
+torch
+gensim   # only for data/fasttext/make_vectors.py
+
+pandas-stubs   # type information for the IDE only
+transformers   # HateBERT
+rich           # progress bars and spinners in main.py

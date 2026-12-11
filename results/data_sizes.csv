@@ -1,0 +1,6 @@
+,jokes,% offensive
+train,4932,33.2
+dev,632,36.7
+test,615,25.9
+test jokes also in Short Jokes,217,58.5
+Short Jokes,231657,

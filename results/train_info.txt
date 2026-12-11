@@ -1,0 +1,22 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 4932 entries, 0 to 4931
+Data columns (total 15 columns):
+ #   Column             Non-Null Count  Dtype  
+---  ------             --------------  -----  
+ 0   id                 4932 non-null   int64  
+ 1   text               4932 non-null   str    
+ 2   is_humor           4932 non-null   int64  
+ 3   humor_rating       4932 non-null   float64
+ 4   humor_controversy  4932 non-null   float64
+ 5   offense_rating     4932 non-null   float64
+ 6   offensive          4932 non-null   bool   
+ 7   explicit_prof      4932 non-null   int64  
+ 8   masked_prof        4932 non-null   int64  
+ 9   prof_count         4932 non-null   int64  
+ 10  n_tokens           4932 non-null   int64  
+ 11  prof_norm          4932 non-null   float64
+ 12  prof_ext           4932 non-null   int64  
+ 13  target_words       4932 non-null   int64  
+ 14  marked             4932 non-null   str    
+dtypes: bool(1), float64(4), int64(8), str(2)
+memory usage: 544.4 KB

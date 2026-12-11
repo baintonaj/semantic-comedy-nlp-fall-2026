@@ -1,0 +1,3 @@
+offensive,explicit_prof,masked_prof,prof_count,n_tokens,prof_norm,prof_ext,target_words
+False,0.032,0.001,0.034,21.034,0.002,0.036,0.412
+True,0.114,0.001,0.115,18.897,0.006,0.146,1.112

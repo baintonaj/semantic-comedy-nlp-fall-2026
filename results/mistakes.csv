@@ -1,0 +1,8 @@
+system,offensive jokes missed,false alarms
+curse words,139,11
+group words,29,109
+final rule,25,117
+decision tree,25,117
+Naive Bayes,40,52
+attention + FastText,20,62
+HateBERT,21,54

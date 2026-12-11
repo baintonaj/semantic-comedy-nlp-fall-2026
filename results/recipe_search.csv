@@ -1,0 +1,18 @@
+model,tried,held-out F1,kept
+group words,original,0.617,True
+group words,+ dev,0.617,False
+final rule,original,0.632,True
+final rule,+ dev,0.632,False
+decision tree,original,0.632,True
+decision tree,+ dev,0.632,False
+Naive Bayes,original,0.681,True
+Naive Bayes,+ dev,0.685,True
+Naive Bayes,+ markers,0.709,True
+attention + FastText,original,0.732,True
+attention + FastText,+ dev,0.736,True
+attention + FastText,+ rating,0.756,True
+attention + FastText,+ markers,0.775,True
+HateBERT,original,0.812,True
+HateBERT,+ dev,0.818,True
+HateBERT,+ rating,0.831,True
+HateBERT,+ markers,0.814,False

@@ -1,0 +1,7 @@
+model,recipe,F1 original,F1 improved,change,change low,change high,P(change <= 0),jokes fixed,jokes newly wrong,p-value
+group words,original,0.638,0.638,0.0,0.0,0.0,1.0,0,0,1.0
+final rule,original,0.648,0.648,0.0,0.0,0.0,1.0,0,0,1.0
+decision tree,original,0.648,0.648,0.0,0.0,0.0,1.0,0,0,1.0
+Naive Bayes,dev+markers,0.676,0.71,0.033,0.024,0.043,0.0,250,148,0.0
+attention + FastText,dev+rating+markers,0.702,0.739,0.037,0.025,0.049,0.0,483,329,0.0
+HateBERT,dev+rating,0.779,0.783,0.004,-0.006,0.014,0.246,264,274,0.698

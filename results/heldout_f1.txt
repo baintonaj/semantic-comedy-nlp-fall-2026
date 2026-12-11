@@ -1,0 +1,1 @@
+F1 on the held-out 10% of train: attention + FastText 0.732
