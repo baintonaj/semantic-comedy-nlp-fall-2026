@@ -66,7 +66,7 @@ Or `make all` to do all three in order.
 
 `make` alone lists every command, including `make retrain`.
 
-The first run takes about 1 hour on an Apple GPU: it fine-tunes HateBERT about 14 times (recipe choice and cross-validation). It saves those in `cache/`, so later runs take a few minutes. CPU work runs in parallel on every core (joblib; works on macOS, Windows and Linux); it was checked to give exactly the same results as running one job at a time. GPU training is not exactly repeatable, so delete `cache/` only if you want to retrain.
+The first run takes about 30 minutes on an Apple GPU: it fine-tunes HateBERT about 14 times (recipe choice and cross-validation). It saves those in `cache/`, so later runs take a few minutes. CPU work runs in parallel on every core (joblib; works on macOS, Windows and Linux); it was checked to give exactly the same results as running one job at a time. GPU training is not exactly repeatable, so delete `cache/` only if you want to retrain. For the same reason, a fresh clone's HateBERT numbers (and the recipe it picks) can differ a little from the committed `results/`, which come from our saved models; every other number comes out exactly the same.
 
 ## Note on the keyword list
 

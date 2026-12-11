@@ -8,6 +8,9 @@ HateBERT is BERT-base, retrained on Reddit comments from communities banned for 
 from pathlib import Path
 
 from transformers import AutoModelForMaskedLM, AutoTokenizer
+from transformers import logging as transformers_logging
+
+transformers_logging.set_verbosity_error()   # hide the harmless note about the unused pooler layer
 
 NAME = "GroNLP/hateBERT"
 REVISION = "ab7a2d40f6c973cb57e63f23bfa2b51d981d028c"   # the exact version used for results/
